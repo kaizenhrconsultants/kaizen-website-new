@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# Do not block asset folders so Google can see your mobile design
+Allow: /assets/
+Allow: /pages/
+
+# Optional: If you generate a sitemap later, uncomment the line below and add your domain
+# Sitemap: https://kaizenhrconsultants.in/sitemap.xml

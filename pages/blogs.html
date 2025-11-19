@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blogs & Insights - Kaizen HR</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Inter'], display: ['Plus Jakarta Sans'] },
+                    colors: { page: '#f8fafc', primary: '#1e1b4b', accent: '#6366f1', secondary: '#ec4899' }
+                },
+            },
+        }
+    </script>
+    
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="font-sans bg-page text-slate-600 antialiased selection:bg-accent selection:text-white overflow-x-hidden">
+
+    <div class="fixed inset-0 -z-10 overflow-hidden pointer-events-none">
+        <div class="absolute top-0 right-1/3 w-96 h-96 bg-teal-100/30 rounded-full mix-blend-multiply filter blur-3xl opacity-70 animate-blob"></div>
+        <div class="absolute bottom-0 left-1/4 w-96 h-96 bg-indigo-100/30 rounded-full mix-blend-multiply filter blur-3xl opacity-70 animate-blob animation-delay-2000"></div>
+    </div>
+
+    <header class="fixed w-full top-0 z-50 transition-all duration-300 glass">
+        <nav class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <a href="../index.html" class="text-2xl font-display font-bold text-primary flex items-center gap-2">
+                    <img src="../assets/images/logo.png" 
+                        alt="Kaizen HR Logo" 
+                        class="h-12 w-auto object-contain">
+                </a>
+                
+                <div class="hidden md:flex items-center space-x-8 font-medium text-sm">
+                    <a href="../index.html" class="text-slate-600 hover:text-accent transition-colors">Home</a>
+                    <a href="about.html" class="text-slate-600 hover:text-accent transition-colors">About Us</a>
+                    <a href="services.html" class="text-slate-600 hover:text-accent transition-colors">Services</a>
+                    <a href="clients.html" class="text-slate-600 hover:text-accent transition-colors">Clients</a>
+                    <a href="blogs.html" class="text-accent font-bold relative after:content-[''] after:absolute after:-bottom-1 after:left-0 after:w-full after:h-0.5 after:bg-accent">Blogs</a>
+                    <a href="careers.html" class="text-slate-600 hover:text-accent transition-colors">Careers</a>
+                    <a href="../index.html#contact" class="px-6 py-2.5 bg-primary text-white rounded-full hover:bg-accent transition-all shadow-lg hover:shadow-accent/50 hover:-translate-y-0.5">Contact Us</a>
+                </div>
+
+                <button id="menu-btn" class="md:hidden text-primary focus:outline-none p-2">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                </button>
+            </div>
+
+            <div id="menu" class="hidden flex-col mt-4 space-y-4 md:hidden pb-4 border-t border-gray-100 pt-4">
+                <a href="../index.html" class="block text-slate-600 px-4">Home</a>
+                <a href="blogs.html" class="block text-accent font-bold px-4">Blogs</a>
+                <a href="about.html" class="block text-slate-600 px-4">About Us</a>
+                <a href="../index.html#contact" class="block mx-4 px-5 py-3 bg-primary text-white rounded-lg text-center">Contact Us</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="pt-32 pb-20">
+        
+        <section class="container mx-auto px-6 mb-20 text-center">
+            <div class="max-w-3xl mx-auto">
+                <span class="hero-animate-1 inline-block py-1 px-3 rounded-full bg-accent/10 text-accent text-xs font-bold tracking-wider mb-4 uppercase">HR Insights</span>
+                <h1 class="hero-animate-2 text-5xl font-display font-bold text-primary mb-6">
+                    News & <span class="text-transparent bg-clip-text bg-gradient-to-r from-accent to-secondary">Perspectives</span>
+                </h1>
+                <p class="hero-animate-3 text-lg text-slate-500">
+                    Stay ahead of the curve with our latest articles on recruitment trends, workplace culture, and talent acquisition strategies.
+                </p>
+            </div>
+        </section>
+
+        <section class="container mx-auto px-6 mb-24 hero-animate-4">
+            <div class="bg-white rounded-[2rem] shadow-xl border border-slate-100 overflow-hidden hover-lift transition-all duration-500 group cursor-pointer">
+                <div class="grid md:grid-cols-2 h-full">
+                    <div class="relative h-64 md:h-full overflow-hidden">
+                        <div class="absolute inset-0 bg-primary/10 group-hover:bg-transparent transition-colors z-10"></div>
+                        <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Featured Blog" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                    </div>
+                    <div class="p-8 md:p-12 flex flex-col justify-center">
+                        <div class="flex items-center gap-4 mb-4">
+                            <span class="px-3 py-1 bg-accent/10 text-accent rounded-full text-xs font-bold uppercase">Trending</span>
+                            <span class="text-slate-400 text-sm">Oct 24, 2025</span>
+                        </div>
+                        <h2 class="text-3xl font-display font-bold text-primary mb-4 group-hover:text-accent transition-colors">The Future of Remote Work: Hybrid Models in 2025</h2>
+                        <p class="text-slate-500 mb-6 leading-relaxed">
+                            As companies navigate the post-pandemic landscape, hybrid work models are evolving. Discover the key strategies top HR leaders are using to maintain culture while offering flexibility.
+                        </p>
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-full bg-slate-200 overflow-hidden">
+                                <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Author" class="w-full h-full object-cover">
+                            </div>
+                            <div>
+                                <p class="text-sm font-bold text-primary">Sarah Jenkins</p>
+                                <p class="text-xs text-slate-500">HR Specialist</p>
+                            </div>
+                            <span class="ml-auto text-accent font-bold group-hover:translate-x-2 transition-transform">&rarr;</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="container mx-auto px-6 mb-24">
+            <div class="flex justify-between items-end mb-12 reveal reveal-up">
+                <h2 class="text-3xl font-display font-bold text-primary">Recent Articles</h2>
+                
+                <div class="hidden md:flex gap-2">
+                    <button class="px-4 py-2 bg-primary text-white rounded-full text-sm font-medium">All</button>
+                    <button class="px-4 py-2 bg-white border border-slate-200 text-slate-600 rounded-full text-sm font-medium hover:border-accent hover:text-accent transition-colors">Recruitment</button>
+                    <button class="px-4 py-2 bg-white border border-slate-200 text-slate-600 rounded-full text-sm font-medium hover:border-accent hover:text-accent transition-colors">Culture</button>
+                    <button class="px-4 py-2 bg-white border border-slate-200 text-slate-600 rounded-full text-sm font-medium hover:border-accent hover:text-accent transition-colors">Tips</button>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <article class="reveal reveal-up group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl border border-slate-100 hover-lift transition-all duration-300">
+                    <div class="relative h-48 overflow-hidden">
+                        <span class="absolute top-4 left-4 bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full text-xs font-bold text-primary z-10">Recruitment</span>
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Interview Tips" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-6">
+                        <div class="text-slate-400 text-xs mb-2">Sep 15, 2025 • 5 min read</div>
+                        <h3 class="text-xl font-bold text-primary mb-3 group-hover:text-accent transition-colors">5 Soft Skills Employers Look For</h3>
+                        <p class="text-slate-500 text-sm mb-4 line-clamp-3">
+                            Technical skills get you the interview, but soft skills get you the job. Here are the top 5 traits hiring managers are prioritizing this year.
+                        </p>
+                        <a href="#" class="inline-flex items-center text-sm font-bold text-accent hover:underline">Read Article <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg></a>
+                    </div>
+                </article>
+
+                <article class="reveal reveal-up delay-100 group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl border border-slate-100 hover-lift transition-all duration-300">
+                    <div class="relative h-48 overflow-hidden">
+                        <span class="absolute top-4 left-4 bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full text-xs font-bold text-secondary z-10">Technology</span>
+                        <img src="https://images.unsplash.com/photo-1555421689-49263376da7a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="AI in HR" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-6">
+                        <div class="text-slate-400 text-xs mb-2">Sep 02, 2025 • 4 min read</div>
+                        <h3 class="text-xl font-bold text-primary mb-3 group-hover:text-accent transition-colors">How AI is Changing Recruitment</h3>
+                        <p class="text-slate-500 text-sm mb-4 line-clamp-3">
+                            From resume parsing to automated scheduling, Artificial Intelligence is streamlining HR. But can it replace the human touch?
+                        </p>
+                        <a href="#" class="inline-flex items-center text-sm font-bold text-accent hover:underline">Read Article <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg></a>
+                    </div>
+                </article>
+
+                <article class="reveal reveal-up delay-200 group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl border border-slate-100 hover-lift transition-all duration-300">
+                    <div class="relative h-48 overflow-hidden">
+                        <span class="absolute top-4 left-4 bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full text-xs font-bold text-teal-600 z-10">Management</span>
+                        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Retention" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-6">
+                        <div class="text-slate-400 text-xs mb-2">Aug 20, 2025 • 6 min read</div>
+                        <h3 class="text-xl font-bold text-primary mb-3 group-hover:text-accent transition-colors">Strategies for Employee Retention</h3>
+                        <p class="text-slate-500 text-sm mb-4 line-clamp-3">
+                            High turnover is costly. Learn how to build a workplace environment where top talent wants to stay and grow.
+                        </p>
+                        <a href="#" class="inline-flex items-center text-sm font-bold text-accent hover:underline">Read Article <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg></a>
+                    </div>
+                </article>
+
+                <article class="reveal reveal-up group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl border border-slate-100 hover-lift transition-all duration-300">
+                    <div class="relative h-48 overflow-hidden">
+                        <span class="absolute top-4 left-4 bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full text-xs font-bold text-primary z-10">Hiring</span>
+                        <img src="https://images.unsplash.com/photo-1586281380349-632531db7ed4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Writing JDs" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-6">
+                        <div class="text-slate-400 text-xs mb-2">Aug 05, 2025 • 3 min read</div>
+                        <h3 class="text-xl font-bold text-primary mb-3 group-hover:text-accent transition-colors">Writing the Perfect Job Description</h3>
+                        <p class="text-slate-500 text-sm mb-4 line-clamp-3">
+                            Attracting the right candidate starts with the JD. Avoid common clichés and learn to write descriptions that convert.
+                        </p>
+                        <a href="#" class="inline-flex items-center text-sm font-bold text-accent hover:underline">Read Article <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg></a>
+                    </div>
+                </article>
+
+                 <article class="reveal reveal-up delay-100 group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl border border-slate-100 hover-lift transition-all duration-300">
+                    <div class="relative h-48 overflow-hidden">
+                        <span class="absolute top-4 left-4 bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full text-xs font-bold text-secondary z-10">Culture</span>
+                        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Diversity" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-6">
+                        <div class="text-slate-400 text-xs mb-2">Jul 28, 2025 • 5 min read</div>
+                        <h3 class="text-xl font-bold text-primary mb-3 group-hover:text-accent transition-colors">Diversity in the Workplace</h3>
+                        <p class="text-slate-500 text-sm mb-4 line-clamp-3">
+                            Why diverse teams perform better. A look at the data behind inclusive hiring and its impact on the bottom line.
+                        </p>
+                        <a href="#" class="inline-flex items-center text-sm font-bold text-accent hover:underline">Read Article <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg></a>
+                    </div>
+                </article>
+
+                 <article class="reveal reveal-up delay-200 group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl border border-slate-100 hover-lift transition-all duration-300">
+                    <div class="relative h-48 overflow-hidden">
+                        <span class="absolute top-4 left-4 bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full text-xs font-bold text-teal-600 z-10">Startups</span>
+                        <img src="https://images.unsplash.com/photo-1559136555-9303dff16302?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Startup Hiring" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-6">
+                        <div class="text-slate-400 text-xs mb-2">Jul 10, 2025 • 4 min read</div>
+                        <h3 class="text-xl font-bold text-primary mb-3 group-hover:text-accent transition-colors">Hiring for Startups vs Corporates</h3>
+                        <p class="text-slate-500 text-sm mb-4 line-clamp-3">
+                            The mindset required for a startup is vastly different from a corporate role. How to identify the right fit for your stage.
+                        </p>
+                        <a href="#" class="inline-flex items-center text-sm font-bold text-accent hover:underline">Read Article <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg></a>
+                    </div>
+                </article>
+
+            </div>
+
+            <div class="flex justify-center mt-16 gap-2 reveal reveal-up">
+                <button class="w-10 h-10 rounded-full bg-primary text-white font-bold flex items-center justify-center">1</button>
+                <button class="w-10 h-10 rounded-full bg-white border border-slate-200 text-slate-600 font-bold flex items-center justify-center hover:border-accent hover:text-accent transition-colors">2</button>
+                <button class="w-10 h-10 rounded-full bg-white border border-slate-200 text-slate-600 font-bold flex items-center justify-center hover:border-accent hover:text-accent transition-colors">→</button>
+            </div>
+        </section>
+
+        <section class="container mx-auto px-6 mb-20">
+            <div class="bg-gradient-to-br from-primary to-indigo-900 rounded-[3rem] p-12 text-center relative overflow-hidden reveal reveal-up">
+                <div class="absolute top-0 left-0 w-64 h-64 bg-white/5 rounded-full -translate-x-1/2 -translate-y-1/2"></div>
+                <div class="absolute bottom-0 right-0 w-64 h-64 bg-accent/20 rounded-full translate-x-1/2 translate-y-1/2 blur-2xl"></div>
+                
+                <div class="relative z-10 max-w-2xl mx-auto">
+                    <h2 class="text-3xl md:text-4xl font-display font-bold text-white mb-4">Get Insights Delivered</h2>
+                    <p class="text-indigo-200 mb-8">
+                        Join 5,000+ HR professionals and receive our latest articles, industry reports, and hiring tips directly in your inbox.
+                    </p>
+                    <form class="flex flex-col sm:flex-row gap-3">
+                        <input type="email" placeholder="Enter your email address" class="flex-grow px-6 py-4 rounded-xl bg-white/10 border border-white/20 text-white placeholder-indigo-300 focus:outline-none focus:border-accent focus:ring-2 focus:ring-accent/50 transition-all">
+                        <button class="px-8 py-4 bg-accent text-white font-bold rounded-xl hover:bg-white hover:text-primary transition-all shadow-lg">Subscribe</button>
+                    </form>
+                    <p class="text-xs text-indigo-400 mt-4">We respect your privacy. Unsubscribe at any time.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-primary text-white pt-20 pb-10 rounded-t-[3rem] reveal reveal-up">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-12 mb-16">
+                <div class="col-span-2 md:col-span-1">
+                    <div class="flex items-center gap-2 text-2xl font-display font-bold mb-6">
+                        <div class="w-8 h-8 bg-white rounded-lg flex items-center justify-center text-primary text-lg">K</div>
+                        Kaizen HR
+                    </div>
+                    <p class="text-indigo-200 text-sm leading-relaxed mb-6">
+                        Connecting businesses with the talent they need to grow. Your trusted partner in strategic recruitment.
+                    </p>
+                </div>
+                
+                <div>
+                    <h4 class="font-display font-bold text-lg mb-6">Contact</h4>
+                    <ul class="space-y-3 text-sm text-indigo-200">
+                        <li class="flex items-center gap-2">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                            +91 91525 25914
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                            enquiry@kaizenhr.com
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-display font-bold text-lg mb-6">Links</h4>
+                    <ul class="space-y-3 text-sm text-indigo-200">
+                        <li><a href="../index.html" class="hover:text-white transition-colors">Home</a></li>
+                        <li><a href="about.html" class="hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="services.html" class="hover:text-white transition-colors">Services</a></li>
+                        <li><a href="careers.html" class="hover:text-white transition-colors">Careers</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-display font-bold text-lg mb-6">Newsletter</h4>
+                    <form class="flex flex-col gap-2">
+                        <input type="email" placeholder="Your email" class="bg-white/10 border border-white/20 rounded-lg px-4 py-2 text-sm text-white placeholder-indigo-300 focus:outline-none focus:border-accent">
+                        <button class="bg-accent hover:bg-secondary text-white text-sm font-bold py-2 rounded-lg transition-colors">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="border-t border-white/10 pt-8 text-center text-indigo-300 text-sm">
+                &copy; 2025 Kaizen HR Consultants. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>
