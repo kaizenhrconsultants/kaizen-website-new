@@ -1,0 +1,6 @@
+name = "kaizen-website"
+compatibility_date = "2025-11-18"
+
+[site]
+bucket = "./public"
+entry-point = "workers-site"
